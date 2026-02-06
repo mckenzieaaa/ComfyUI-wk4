@@ -24,3 +24,4 @@ Fixed a bug where input_tokens and cached_tokens were sometimes reported incorre
 Fixed edge cases in which Developer Mode wouldn't turn on automatically when updating 0.3 -> 0.4
 
 <img width="3839" height="2158" alt="image" src="https://github.com/user-attachments/assets/35ee6c54-416b-48d2-ba9c-2ab221d02dd5" />
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/2a57b072-9d01-4247-8bf6-2c7dbbb3acc0" />
